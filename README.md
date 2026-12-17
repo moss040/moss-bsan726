@@ -12,8 +12,8 @@ This is code from a class I took at the University of Kansas in Fall 2026. The c
 
 ## Blog posts
 
-- [How Two Typos Hid Over $30,000 in Sales](PASTE-POST-1-LINK-HERE)
-- [What 38,187 NFL Plays Taught Me About Databases](PASTE-POST-2-LINK-HERE)
+- [How Two Typos Hid Over $30,000 in Sales](https://medium.com/@massimo.smaldino/how-two-typos-hid-33-582-in-sales-c13f9f7eb885)
+- [What 38,187 NFL Plays Taught Me About Databases](https://medium.com/@massimo.smaldino/what-38-187-nfl-plays-taught-me-about-databases-d0f622ca7280)
 
 The Midwest sales example in the first post comes from `sales_data_warehouse.sql`.
 
